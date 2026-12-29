@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Conab revisions",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_conab_revisions",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CONAB_REVISIONS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
